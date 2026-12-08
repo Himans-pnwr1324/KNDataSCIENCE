@@ -1,0 +1,51 @@
+OrderID,Date,CustomerName,ProductCategory,ProductName,Quantity,UnitPrice,TotalAmount,PaymentMethod,ShippingStatus
+1001,2026-05-01,Aarav Sharma,Electronics,Wireless Mouse,2,25.00,50.00,Credit Card,Delivered
+1002,2026-05-01,Priya Patel,Clothing,Cotton T-Shirt,3,15.00,45.00,UPI,Delivered
+1003,2026-05-02,Rohan Verma,Home & Kitchen,Coffee Maker,1,80.00,80.00,Debit Card,Shipped
+1004,2026-05-02,Ananya Gupta,Books,Sci-Fi Novel,2,12.50,25.00,UPI,Delivered
+1005,2026-05-03,Vikram Singh,Electronics,Bluetooth Speaker,1,45.00,45.00,Credit Card,Processing
+1006,2026-05-03,Neha Reddy,Beauty,Face Cream,2,20.00,40.00,Net Banking,Delivered
+1007,2026-05-04,Amit Kumar,Sports,Yoga Mat,1,30.00,30.00,UPI,Delivered
+1008,2026-05-04,Sneha Joshi,Home & Kitchen,LED Desk Lamp,1,35.00,35.00,Credit Card,Shipped
+1009,2026-05-05,Rahul Sen,Electronics,USB-C Hub,2,18.00,36.00,Debit Card,Delivered
+1010,2026-05-05,Pooja Nair,Clothing,Denim Jeans,1,40.00,40.00,UPI,Cancelled
+1011,2026-05-06,Manish Rao,Books,Cookbook,1,22.00,22.00,Credit Card,Delivered
+1012,2026-05-06,Kavita Iyer,Home & Kitchen,Blender,1,55.00,55.00,Net Banking,Delivered
+1013,2026-05-07,Deepak Das,Electronics,Gaming Headset,1,60.00,60.00,UPI,Shipped
+1014,2026-05-07,Sunita Mehta,Beauty,Lipstick Set,2,15.00,30.00,Credit Card,Delivered
+1015,2026-05-08,Aditya Roy,Sports,Dumbbell Set,1,75.00,75.00,Debit Card,Processing
+1016,2026-05-08,Meera Kulkarni,Clothing,Winter Jacket,1,90.00,90.00,UPI,Delivered
+1017,2026-05-09,Kiran Kumar,Home & Kitchen,Non-Stick Pan,2,25.00,50.00,Credit Card,Delivered
+1018,2026-05-09,Divya Pillai,Electronics,Phone Stand,4,10.00,40.00,UPI,Shipped
+1019,2026-05-10,Arjun Menon,Books,Self-Help Guide,1,16.00,16.00,Net Banking,Delivered
+1020,2026-05-10,Swati Ghosh,Beauty,Shampoo,2,14.00,28.00,Credit Card,Delivered
+1021,2026-05-11,Nikhil Joshi,Sports,Resistance Bands,3,11.00,33.00,UPI,Delivered
+1022,2026-05-11,Tanvi Shah,Home & Kitchen,Storage Boxes,4,12.00,48.00,Debit Card,Shipped
+1023,2026-05-12,Varun Malhotra,Electronics,Portable Charger,1,30.00,30.00,Credit Card,Delivered
+1024,2026-05-12,Ritu Bansal,Clothing,Scarf,2,12.00,24.00,UPI,Delivered
+1025,2026-05-13,Siddharth Jain,Books,History Book,1,28.00,28.00,Net Banking,Processing
+1026,2026-05-13,Preeti Saxena,Home & Kitchen,Water Bottle,2,15.00,30.00,Credit Card,Delivered
+1027,2026-05-14,Kunal Kapoor,Electronics,Webcam,1,50.00,50.00,UPI,Delivered
+1028,2026-05-14,Nisha Agarwal,Beauty,Sunscreen,2,18.00,36.00,Debit Card,Shipped
+1029,2026-05-15,Tarun Bhatia,Sports,Running Shoes,1,85.00,85.00,Credit Card,Delivered
+1030,2026-05-15,Geeta Trivedi,Clothing,Kurti,2,20.00,40.00,UPI,Delivered
+1031,2026-05-16,Abhishek Nambiar,Home & Kitchen,Dinner Set,1,65.00,65.00,Net Banking,Shipped
+1032,2026-05-16,Jyoti Deshmukh,Books,Biography,1,24.00,24.00,Credit Card,Delivered
+1033,2026-05-17,Suresh Pillai,Electronics,Keyboard,1,40.00,40.00,UPI,Delivered
+1034,2026-05-17,Pallavi Chawla,Beauty,Perfume,1,45.00,45.00,Debit Card,Processing
+1035,2026-05-18,Mohit Arora,Sports,Football,1,25.00,25.00,Credit Card,Delivered
+1036,2026-05-18,Shweta Verma,Home & Kitchen,Cushion Covers,4,8.00,32.00,UPI,Delivered
+1037,2026-05-19,Gaurav Tiwari,Clothing,Formal Shirt,2,28.00,56.00,Net Banking,Shipped
+1038,2026-05-19,Radha Raman,Electronics,Microphone,1,70.00,70.00,Credit Card,Delivered
+1039,2026-05-20,Manoj Pandey,Books,Poetry Collection,2,14.00,28.00,UPI,Delivered
+1040,2026-05-20,Bhavna Kapoor,Beauty,Face Wash,3,10.00,30.00,Debit Card,Delivered
+1041,2026-05-21,Yashwant Rao,Sports,Cricket Bat,1,95.00,95.00,Credit Card,Shipped
+1042,2026-05-21,Alka Joshi,Home & Kitchen,Wall Clock,1,20.00,20.00,UPI,Delivered
+1043,2026-05-22,Sameer Khan,Electronics,External Hard Drive,1,85.00,85.00,Net Banking,Delivered
+1044,2026-05-22,Simran Kaur,Clothing,Leggings,3,12.00,36.00,Credit Card,Delivered
+1045,2026-05-23,Vineet Chopra,Books,Business Guide,1,30.00,30.00,UPI,Processing
+1046,2026-05-23,Deepika Shetty,Beauty,Hair Oil,2,11.00,22.00,Debit Card,Delivered
+1047,2026-05-24,Harish Kumar,Sports,Badminton Racket,2,35.00,70.00,Credit Card,Delivered
+1048,2026-05-24,Monika Sharma,Home & Kitchen,Chopping Board,1,15.00,15.00,UPI,Shipped
+1049,2026-05-25,Jatin Patel,Electronics,Smartwatch,1,120.00,120.00,Net Banking,Delivered
+1050,2026-05-25,Anita Mukherjee,Clothing,Saree,1,70.00,70.00,Credit Card,Delivered

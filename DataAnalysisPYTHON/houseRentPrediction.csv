@@ -1,0 +1,51 @@
+Property_ID,City,Neighborhood,Type,Bedrooms,Bathrooms,Size_SqFt,Monthly_Rent_USD
+PROP1001,Los Angeles,Downtown,Townhouse,2,1,1130,3556
+PROP1002,Dallas,Suburb,Single-Family,1,1,438,2661
+PROP1003,Houston,Oakwood,Apartment,2,3,1465,3484
+PROP1004,San Diego,Parkside,Townhouse,1,1,659,2943
+PROP1005,Philadelphia,West End,Condo,2,2,927,2935
+PROP1006,Los Angeles,East Side,Townhouse,3,1,2042,4696
+PROP1007,San Antonio,Suburb,Townhouse,3,3,1674,3974
+PROP1008,New York,Uptown,Townhouse,1,1,544,2829
+PROP1009,Phoenix,Riverside,Townhouse,2,2,1215,3315
+PROP1010,Phoenix,Suburb,Condo,2,1,1369,3033
+PROP1011,Dallas,Uptown,Townhouse,1,1,525,2781
+PROP1012,San Antonio,West End,Apartment,2,3,1176,3475
+PROP1013,San Diego,Greenwood,Single-Family,2,2,1005,3985
+PROP1014,Dallas,Oakwood,Townhouse,4,3,2508,5918
+PROP1015,Chicago,Oakwood,Single-Family,1,1,452,2639
+PROP1016,Chicago,Greenwood,Apartment,4,2,2691,5880
+PROP1017,Dallas,Downtown,Apartment,3,3,1750,4950
+PROP1018,San Antonio,Midtown,Single-Family,1,1,662,2319
+PROP1019,Chicago,Oakwood,Apartment,3,3,2132,5206
+PROP1020,Chicago,East Side,Condo,1,1,690,2761
+PROP1021,Los Angeles,East Side,Townhouse,2,1,1191,3592
+PROP1022,Los Angeles,Riverside,Apartment,2,1,1426,3824
+PROP1023,Phoenix,Oakwood,Single-Family,2,3,1186,3307
+PROP1024,San Antonio,East Side,Single-Family,4,1,2161,4360
+PROP1025,Philadelphia,Downtown,Condo,2,1,1053,2965
+PROP1026,New York,Uptown,Apartment,1,1,587,2932
+PROP1027,Houston,West End,Single-Family,2,3,1119,3387
+PROP1028,San Jose,Riverside,Condo,4,2,2012,5258
+PROP1029,San Antonio,East Side,Single-Family,4,2,1880,4638
+PROP1030,Los Angeles,Downtown,Single-Family,3,1,1630,4401
+PROP1031,Dallas,Riverside,Condo,4,1,2286,5355
+PROP1032,Los Angeles,Riverside,Apartment,1,1,679,2790
+PROP1033,Houston,Midtown,Single-Family,4,2,2138,4540
+PROP1034,Chicago,Greenwood,Apartment,4,2,2601,5896
+PROP1035,Dallas,Riverside,Condo,2,2,1036,3924
+PROP1036,Dallas,Downtown,Townhouse,1,1,574,2903
+PROP1037,Dallas,Oakwood,Condo,1,1,680,2839
+PROP1038,Los Angeles,Parkside,Single-Family,2,1,1102,3678
+PROP1039,San Jose,Downtown,Townhouse,1,1,688,3124
+PROP1040,New York,Downtown,Condo,3,2,1980,5120
+PROP1041,Philadelphia,Parkside,Apartment,3,2,1540,3612
+PROP1042,Houston,Uptown,Townhouse,2,2,1120,3140
+PROP1043,San Diego,Midtown,Apartment,1,1,590,2680
+PROP1044,Phoenix,West End,Single-Family,3,2,1740,3810
+PROP1045,Chicago,Suburb,Condo,2,1,980,3150
+PROP1046,San Jose,Uptown,Single-Family,4,3,2450,5890
+PROP1047,New York,West End,Apartment,2,2,1250,4100
+PROP1048,Houston,East Side,Condo,1,1,620,2240
+PROP1049,Philadelphia,Midtown,Townhouse,3,2,1680,3790
+PROP1050,San Diego,Suburb,Single-Family,4,3,2600,6120
